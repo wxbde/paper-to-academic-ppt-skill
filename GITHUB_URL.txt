@@ -1,2 +1,2 @@
-https://github.com/wxbde/academic-ppt-skill
+https://github.com/wxbde/paper-to-academic-ppt-skill
 SKILL.md
