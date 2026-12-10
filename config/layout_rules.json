@@ -1,0 +1,136 @@
+{
+  "version": "1.0.0",
+  "description": "版式约束规则。所有字号/间距/容器尺寸从本文件读取，生成时逐页记录决策，避免散落在代码中的魔法数字。",
+  "slide_area_in": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "safe_margin_in": {
+    "left": 0.62,
+    "right": 0.62,
+    "top": 0.45,
+    "bottom": 0.55
+  },
+  "font_ladder_pt": [
+    30,
+    28,
+    26,
+    24,
+    22,
+    20,
+    18,
+    16
+  ],
+  "min_font_pt": 16,
+  "title_min_font_pt": 22,
+  "max_title_lines": 2,
+  "body_line_spacing": 1.18,
+  "paragraph_gap_pt": 10,
+  "max_bullets": 5,
+  "max_chars_per_bullet": 46,
+  "overflow_policy": {
+    "order": [
+      "shrink_within_ladder",
+      "condense_bullets",
+      "split_to_next_page",
+      "mark_unresolved"
+    ],
+    "allow_below_min": false,
+    "note": "字号不得降到 min_font_pt 以下；仍溢出时先删减次要条目，再拆页，最后标记为未解决并写入偏差报告。"
+  },
+  "footer": {
+    "enabled": true,
+    "text": "学术汇报 · 逐页来源见备注与证据映射",
+    "font_pt": 10,
+    "position_in": {
+      "left": 0.62,
+      "top": 7.02,
+      "width": 8.2,
+      "height": 0.3
+    }
+  },
+  "page_number": {
+    "enabled": true,
+    "format": "{n} / {total}",
+    "font_pt": 10,
+    "position_in": {
+      "left": 11.7,
+      "top": 7.02,
+      "width": 1.0,
+      "height": 0.3
+    }
+  },
+  "chart": {
+    "fit_mode": "contain",
+    "min_axis_font_pt": 12,
+    "max_width_ratio": 0.92,
+    "max_height_ratio": 0.66,
+    "target_dpi": 200,
+    "letterbox_color": "#FFFFFF",
+    "numbering_prefix": "图",
+    "require_caption_match": true
+  },
+  "page_types": {
+    "cover": {
+      "layout_key": "cover",
+      "title_font_pt": 34,
+      "subtitle_font_pt": 20,
+      "body_font_pt": 18,
+      "max_bullets": 3,
+      "show_footer": false,
+      "show_page_number": false
+    },
+    "outline": {
+      "layout_key": "content",
+      "title_font_pt": 30,
+      "body_font_pt": 22,
+      "max_bullets": 5,
+      "show_footer": true,
+      "show_page_number": true
+    },
+    "question": {
+      "layout_key": "content",
+      "title_font_pt": 30,
+      "body_font_pt": 22,
+      "max_bullets": 4,
+      "show_footer": true,
+      "show_page_number": true
+    },
+    "methods": {
+      "layout_key": "content",
+      "title_font_pt": 30,
+      "body_font_pt": 20,
+      "max_bullets": 5,
+      "show_footer": true,
+      "show_page_number": true
+    },
+    "results": {
+      "layout_key": "figure",
+      "title_font_pt": 28,
+      "body_font_pt": 18,
+      "max_bullets": 4,
+      "show_footer": true,
+      "show_page_number": true
+    },
+    "limitations": {
+      "layout_key": "content",
+      "title_font_pt": 30,
+      "body_font_pt": 20,
+      "max_bullets": 4,
+      "show_footer": true,
+      "show_page_number": true
+    },
+    "conclusion": {
+      "layout_key": "content",
+      "title_font_pt": 30,
+      "body_font_pt": 21,
+      "max_bullets": 5,
+      "show_footer": true,
+      "show_page_number": true
+    }
+  },
+  "body_max_font_pt": 24,
+  "figure_page_max_font_pt": 20,
+  "caption_font_pt": 12,
+  "max_chars_per_claim": 80
+}

@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "description": "中英文字体搭配与测量用字体文件映射。font_files 仅用于文本溢出测量，不嵌入 PPTX；主题字体优先继承模板。",
+  "pairs": {
+    "default": {
+      "latin": "Arial",
+      "east_asian": "Microsoft YaHei",
+      "latin_fallback": "Calibri",
+      "east_asian_fallback": "SimSun"
+    },
+    "heading": {
+      "latin": "Arial",
+      "east_asian": "Microsoft YaHei",
+      "latin_fallback": "Calibri",
+      "east_asian_fallback": "SimHei"
+    },
+    "body": {
+      "latin": "Arial",
+      "east_asian": "Microsoft YaHei",
+      "latin_fallback": "Calibri",
+      "east_asian_fallback": "SimSun"
+    },
+    "caption": {
+      "latin": "Arial",
+      "east_asian": "SimSun",
+      "latin_fallback": "Calibri",
+      "east_asian_fallback": "Microsoft YaHei"
+    }
+  },
+  "font_files": {
+    "Microsoft YaHei": ["C:/Windows/Fonts/msyh.ttc", "C:/Windows/Fonts/msyhbd.ttc"],
+    "SimSun": ["C:/Windows/Fonts/simsun.ttc", "C:/Windows/Fonts/simsunb.ttf"],
+    "SimHei": ["C:/Windows/Fonts/simhei.ttf"],
+    "Arial": ["C:/Windows/Fonts/arial.ttf", "C:/Windows/Fonts/arialbd.ttf"],
+    "Calibri": ["C:/Windows/Fonts/calibri.ttf", "C:/Windows/Fonts/calibrib.ttf"],
+    "Noto Sans CJK SC": ["/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"],
+    "DejaVu Sans": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+  },
+  "theme_color_roles": {
+    "title": "tx1",
+    "body": "tx1",
+    "accent": "accent1",
+    "secondary": "accent2",
+    "footer": "tx2"
+  },
+  "contrast_min_ratio": 4.5,
+  "notes": [
+    "生成时仅在规则显式要求时写死字体；否则保留占位符从母版/版式继承的主题字体。",
+    "若测量字体文件不存在，layout_engine 退化为基于字符数的估算，并在偏差报告中记录。"
+  ]
+}

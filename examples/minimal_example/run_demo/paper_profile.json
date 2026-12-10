@@ -1,0 +1,236 @@
+{
+  "paper": {
+    "path": "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\examples\\minimal_example\\paper_sample.txt",
+    "sha256": "180dfd84af94793132e0f585fe49c3f3ad37e298012379ee6b446670bb5f6721",
+    "size_bytes": 1699,
+    "extract_backend": "plain-text",
+    "warnings": []
+  },
+  "preprocessing": {
+    "cjk_dominant": true,
+    "noise_lines_dropped": 1,
+    "noise_sentences_dropped": 0,
+    "fragment_prefix_stripped": 0,
+    "noise_fallback_fields": [],
+    "chars_per_page": 619.0,
+    "scanned_pdf_likely": false
+  },
+  "page_count": 1,
+  "title_guess": "示例材料（非正式案例；仅用于演示接口与完整流程）",
+  "sections": [
+    {
+      "type": "front_matter",
+      "header": "(标题/作者/未分类开头)",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "abstract",
+      "header": "摘要",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "introduction",
+      "header": "1 引言",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "methods",
+      "header": "2 方法",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "results",
+      "header": "3 结果",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "discussion",
+      "header": "4 讨论与局限",
+      "start_page": 1,
+      "paragraph_count": 1
+    },
+    {
+      "type": "conclusion",
+      "header": "5 结论",
+      "start_page": 1,
+      "paragraph_count": 1
+    }
+  ],
+  "mainline": {
+    "research_question": [
+      {
+        "text": "本文研究有限样本条件下表格结构识别的稳定性问题。",
+        "locator": {
+          "page": 1,
+          "block": 1,
+          "quote": "本文研究有限样本条件下表格结构识别的稳定性问题。我们提出一种轻量对齐方法，并在公开数据集上验证其效果。结果显示，该方法在困难样本上的准确率提升了 8.3%，同时保持了较低的计算开销。"
+        },
+        "section": "abstract",
+        "confidence": "high",
+        "hint_hits": 2
+      },
+      {
+        "text": "本文研究如何在有限标注样本下提高结构识别的稳定性。",
+        "locator": {
+          "page": 1,
+          "block": 2,
+          "quote": "表格结构识别是文档理解中的基础任务。现有方法在单元格合并与跨页表格上表现不稳定，这限制了后续信息抽取的可靠性。本文研究如何在有限标注样本下提高结构识别的稳定性。我们探讨对齐约束与局部上下文的联合作用。"
+        },
+        "section": "introduction",
+        "confidence": "high",
+        "hint_hits": 2
+      }
+    ],
+    "methods": [
+      {
+        "text": "实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。",
+        "locator": {
+          "page": 1,
+          "block": 3,
+          "quote": "本文提出一种轻量对齐方法。该方法使用行列位置嵌入作为初始表示，并通过局部上下文模块修正合并单元格的边界。实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。评价指标包括结构准确率和单元格级 F1。"
+        },
+        "section": "methods",
+        "confidence": "high",
+        "hint_hits": 2
+      },
+      {
+        "text": "本文提出一种轻量对齐方法。",
+        "locator": {
+          "page": 1,
+          "block": 3,
+          "quote": "本文提出一种轻量对齐方法。该方法使用行列位置嵌入作为初始表示，并通过局部上下文模块修正合并单元格的边界。实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。评价指标包括结构准确率和单元格级 F1。"
+        },
+        "section": "methods",
+        "confidence": "medium",
+        "hint_hits": 1
+      },
+      {
+        "text": "该方法使用行列位置嵌入作为初始表示，并通过局部上下文模块修正合并单元格的边界。",
+        "locator": {
+          "page": 1,
+          "block": 3,
+          "quote": "本文提出一种轻量对齐方法。该方法使用行列位置嵌入作为初始表示，并通过局部上下文模块修正合并单元格的边界。实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。评价指标包括结构准确率和单元格级 F1。"
+        },
+        "section": "methods",
+        "confidence": "medium",
+        "hint_hits": 1
+      },
+      {
+        "text": "评价指标包括结构准确率和单元格级 F1。",
+        "locator": {
+          "page": 1,
+          "block": 3,
+          "quote": "本文提出一种轻量对齐方法。该方法使用行列位置嵌入作为初始表示，并通过局部上下文模块修正合并单元格的边界。实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。评价指标包括结构准确率和单元格级 F1。"
+        },
+        "section": "methods",
+        "confidence": "medium",
+        "hint_hits": 1
+      }
+    ],
+    "results": [
+      {
+        "text": "在公开数据集上，本文方法的结构准确率达到 91.4%，比基线方法提升 8.3%。",
+        "locator": {
+          "page": 1,
+          "block": 4,
+          "quote": "在公开数据集上，本文方法的结构准确率达到 91.4%，比基线方法提升 8.3%。单元格级 F1 达到 0.87。消融实验显示，位置嵌入贡献了 3.1% 的提升，局部上下文模块贡献了 5.2% 的提升。"
+        },
+        "section": "results",
+        "confidence": "high",
+        "hint_hits": 6
+      },
+      {
+        "text": "消融实验显示，位置嵌入贡献了 3.1% 的提升，局部上下文模块贡献了 5.2% 的提升。",
+        "locator": {
+          "page": 1,
+          "block": 4,
+          "quote": "在公开数据集上，本文方法的结构准确率达到 91.4%，比基线方法提升 8.3%。单元格级 F1 达到 0.87。消融实验显示，位置嵌入贡献了 3.1% 的提升，局部上下文模块贡献了 5.2% 的提升。"
+        },
+        "section": "results",
+        "confidence": "high",
+        "hint_hits": 4
+      },
+      {
+        "text": "单元格级 F1 达到 0.87。",
+        "locator": {
+          "page": 1,
+          "block": 4,
+          "quote": "在公开数据集上，本文方法的结构准确率达到 91.4%，比基线方法提升 8.3%。单元格级 F1 达到 0.87。消融实验显示，位置嵌入贡献了 3.1% 的提升，局部上下文模块贡献了 5.2% 的提升。"
+        },
+        "section": "results",
+        "confidence": "medium",
+        "hint_hits": 1
+      }
+    ],
+    "limitations": [
+      {
+        "text": "本文方法的局限在于对跨页表格的处理仍不充分，且在极小样本条件下提升有限。",
+        "locator": {
+          "page": 1,
+          "block": 6,
+          "quote": "本文方法的局限在于对跨页表格的处理仍不充分，且在极小样本条件下提升有限。未来工作将探索更通用的跨页对齐策略。"
+        },
+        "section": "discussion",
+        "confidence": "high",
+        "hint_hits": 2
+      },
+      {
+        "text": "未来工作将探索更通用的跨页对齐策略。",
+        "locator": {
+          "page": 1,
+          "block": 6,
+          "quote": "本文方法的局限在于对跨页表格的处理仍不充分，且在极小样本条件下提升有限。未来工作将探索更通用的跨页对齐策略。"
+        },
+        "section": "discussion",
+        "confidence": "low",
+        "hint_hits": 1
+      }
+    ],
+    "conclusion": [
+      {
+        "text": "本文针对有限样本条件下的表格结构识别提出轻量对齐方法，在公开数据集上取得稳定提升，验证了位置嵌入与局部上下文联合建模的有效性。",
+        "locator": {
+          "page": 1,
+          "block": 7,
+          "quote": "本文针对有限样本条件下的表格结构识别提出轻量对齐方法，在公开数据集上取得稳定提升，验证了位置嵌入与局部上下文联合建模的有效性。"
+        },
+        "section": "conclusion",
+        "confidence": "high",
+        "hint_hits": 2
+      },
+      {
+        "text": "本文方法的局限在于对跨页表格的处理仍不充分，且在极小样本条件下提升有限。",
+        "locator": {
+          "page": 1,
+          "block": 6,
+          "quote": "本文方法的局限在于对跨页表格的处理仍不充分，且在极小样本条件下提升有限。未来工作将探索更通用的跨页对齐策略。"
+        },
+        "section": "discussion",
+        "confidence": "medium",
+        "hint_hits": 1
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "图1",
+      "caption": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。",
+      "locator": {
+        "page": 1,
+        "block": 5,
+        "quote": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。"
+      }
+    }
+  ],
+  "tables": [],
+  "uncertainties": [],
+  "notes": [
+    "text 与 quote 均为原文句子，未做改写；汇报页的凝练表述在 plan_deck.py 中生成并记录来源。",
+    "confidence 为启发式打分结果，仅表示证据强度，不代表事实正确性。"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "container_in": {
+    "width": 6.0,
+    "height": 4.5,
+    "source": "picture_placeholder:1"
+  },
+  "charts": [
+    {
+      "id": "图1",
+      "caption": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。",
+      "caption_locator": {
+        "page": 1,
+        "block": 5,
+        "quote": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。"
+      },
+      "source_path": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\chart_sources\\placeholder_图1.png",
+      "source_origin": "placeholder_generated",
+      "adapted_path": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\charts\\chart_01_图1.png",
+      "container_in": {
+        "width": 6.0,
+        "height": 4.5
+      },
+      "container_source": "picture_placeholder:1",
+      "fit": {
+        "ok": true,
+        "source": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\chart_sources\\placeholder_图1.png",
+        "output": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\charts\\chart_01_图1.png",
+        "native_px": [
+          1200,
+          720
+        ],
+        "target_px": [
+          1200,
+          900
+        ],
+        "rendered_px": [
+          1200,
+          720
+        ],
+        "scale": 1.0,
+        "letterbox_px": {
+          "left": 0,
+          "top": 90,
+          "right": 0,
+          "bottom": 90
+        },
+        "aspect_ratio_preserved": true,
+        "dpi": 200
+      },
+      "sha256": "20180e61304937eccab88acdc2b3e13773ee9e21ff6ed13e54268f4da14e654a",
+      "warnings": [
+        "图表源文件缺失，已生成标注占位图；不得据此解读数值"
+      ]
+    }
+  ],
+  "numbering_policy": "图号来自论文题注；正文引用由 deck_plan.figure_refs 统一生成",
+  "pdf_image_scan": {
+    "enabled": false,
+    "pages": 0,
+    "watermark_images_skipped": 0,
+    "error": "not_pdf_or_missing"
+  },
+  "warnings": [
+    "图表源文件缺失，已生成标注占位图；不得据此解读数值"
+  ]
+}

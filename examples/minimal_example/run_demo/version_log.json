@@ -1,0 +1,207 @@
+{
+  "pipeline_version": "2.0.0",
+  "started_at": "2026-12-10T18:25:35+08:00",
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "executable": "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe"
+  },
+  "inputs": {
+    "paper": "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\examples\\minimal_example\\paper_sample.txt",
+    "paper_sha256": "180dfd84af94793132e0f585fe49c3f3ad37e298012379ee6b446670bb5f6721",
+    "template": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\demo_template.pptx",
+    "template_sha256": "c2d57d7045c4599755a1c69c501cec2c095efba798eee495ef3f5b4c1aceb01e",
+    "figures_dir": null,
+    "max_figures": 1,
+    "skip_export": false
+  },
+  "configs": {
+    "layout_rules": "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\layout_rules.json",
+    "layout_rules_sha256": "f6cb1fee70b8d592caded3b9cb31932792f1974f9869746dc6d31e715c63712f",
+    "font_pairs": "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\font_pairs.json",
+    "font_pairs_sha256": "5c82d38fa963f9719458d23c88422fbb05978125011eead31c5d390732a3093f"
+  },
+  "script_hashes": {
+    "analyze_template.py": "6f746b112616801e2760ad09aa001d0395d2c8a85291d92ed6b06ad211b47082",
+    "build_pptx.py": "cc427f1d06c2e7c8f9625e642865d20fa0bb6a32e17a8ba8f1bc72454504a674",
+    "chart_adapter.py": "02d40a2e05ef3b273ceed00f3c65ab7f0eedf39b36af9ffd4dbfb24b9aaae872",
+    "check_env.py": "42eae0ba5463906284ab37d1ad1c02158192d322f8e64650aab6c2193add1042",
+    "common.py": "d611aa1a9e64f1156d2fa464f39d95c13fc8bbd35c698e51fed5b9c0a9bce9ef",
+    "consistency_check.py": "b7d5d7f8266ebe9ca4920248bbbd6b70dc831eca2fcfdc663d9f8a2b52059cad",
+    "export_render.py": "9c32d275f11f9b865a0f75942d84331a06351bf792b1466029fae9451645d104",
+    "extract_paper.py": "ec273b6090b19107eba065001f0d969deb869fa39000e3ed53c69078f1e14ff0",
+    "harbor_run.py": "93718b1471da994fa6d704bfba0f6ce3381b5a0b4a6995d6ed8ebbdda2d36a76",
+    "layout_engine.py": "10a012eee2f0b1ea6108a95927d6b4bbf21fe9ea5f22a0f0a01bc59f11939b0f",
+    "make_demo_template.py": "821df3d2ba2b3366d87a943ca87c0a1cc91760b5772e01adfbeb192bd79cfea4",
+    "plan_deck.py": "def08bb0b26209181879210f0372affd433c3e269538dc24636a32eb37481b18",
+    "run_pipeline.py": "965c9677d5dc8c41e9fb5cc707d31b487a5d9b57ad516c1fb135b94ada9d05a8",
+    "stencil.py": "f5c64a0409b62f0de51e9aa43a9f08601be4b85d250f4bb897db3b25d965ba3f",
+    "verify.py": "b98f5ee0849485bcd510ae7151807b4482519af87980d59cdb4af8183dc45ebc"
+  },
+  "steps": [
+    {
+      "name": "analyze_template",
+      "script": "analyze_template.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 1.45,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\analyze_template.py",
+        "--template",
+        "D:/workbuddy/2026-12-09-15-27-39/local-test/c7b80f0d/demo_template.pptx",
+        "--out",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\template_profile.json"
+      ]
+    },
+    {
+      "name": "extract_paper",
+      "script": "extract_paper.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 0.51,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\extract_paper.py",
+        "--paper",
+        "examples/minimal_example/paper_sample.txt",
+        "--out",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\paper_profile.json"
+      ]
+    },
+    {
+      "name": "plan_deck",
+      "script": "plan_deck.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 0.51,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\plan_deck.py",
+        "--paper-profile",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\paper_profile.json",
+        "--template-profile",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\template_profile.json",
+        "--out",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck_plan.json",
+        "--rules",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\layout_rules.json",
+        "--max-figures",
+        "1"
+      ]
+    },
+    {
+      "name": "chart_adapter",
+      "script": "chart_adapter.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 0.9,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\chart_adapter.py",
+        "--paper-profile",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\paper_profile.json",
+        "--template-profile",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\template_profile.json",
+        "--deck-plan",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck_plan.json",
+        "--out-dir",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh",
+        "--font-config",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\font_pairs.json",
+        "--rules",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\layout_rules.json"
+      ]
+    },
+    {
+      "name": "build_pptx",
+      "script": "build_pptx.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 1.58,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\build_pptx.py",
+        "--template",
+        "D:/workbuddy/2026-12-09-15-27-39/local-test/c7b80f0d/demo_template.pptx",
+        "--deck-plan",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck_plan.json",
+        "--chart-manifest",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\chart_manifest.json",
+        "--out",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck.pptx",
+        "--run-dir",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh",
+        "--template-profile",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\template_profile.json",
+        "--rules",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\layout_rules.json",
+        "--font-config",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\font_pairs.json"
+      ]
+    },
+    {
+      "name": "consistency_check",
+      "script": "consistency_check.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 1.27,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\consistency_check.py",
+        "--pptx",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck.pptx",
+        "--deck-plan",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck_plan.json",
+        "--chart-manifest",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\chart_manifest.json",
+        "--inheritance",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\inheritance_report.json",
+        "--out",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\self_check.json",
+        "--rules",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\config\\layout_rules.json"
+      ]
+    },
+    {
+      "name": "export_render",
+      "script": "export_render.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 26.19,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\export_render.py",
+        "--pptx",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck.pptx",
+        "--out-dir",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh"
+      ]
+    },
+    {
+      "name": "verify",
+      "script": "verify.py",
+      "returncode": 0,
+      "status": "ok",
+      "seconds": 1.22,
+      "command": [
+        "C:\\Users\\21718\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\paper-to-academic-ppt\\scripts\\verify.py",
+        "--deck-plan",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck_plan.json",
+        "--pptx",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck.pptx",
+        "--self-check",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\self_check.json",
+        "--export-report",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\export_report.json",
+        "--inheritance",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\inheritance_report.json",
+        "--out-dir",
+        "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh"
+      ]
+    }
+  ],
+  "status": "completed",
+  "finished_at": "2026-12-10T18:26:08+08:00"
+}

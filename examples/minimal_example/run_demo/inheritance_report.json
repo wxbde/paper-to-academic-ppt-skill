@@ -1,0 +1,676 @@
+{
+  "pptx": {
+    "path": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deck.pptx",
+    "sha256": "b1538a3a900a85693e8e94389303826478b01f68b6f1f2b31826e71157810552",
+    "size_bytes": 93567
+  },
+  "slides": [
+    {
+      "page": 1,
+      "layout_name": "Title Slide",
+      "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout1.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    },
+    {
+      "page": 2,
+      "layout_name": "Title and Content",
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout2.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    },
+    {
+      "page": 3,
+      "layout_name": "Title and Content",
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout2.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    },
+    {
+      "page": 4,
+      "layout_name": "Title and Content",
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout2.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    },
+    {
+      "page": 5,
+      "layout_name": "Picture with Caption",
+      "layout_part": "/ppt/slideLayouts/slideLayout9.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout9.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1",
+        "2"
+      ],
+      "placeholder_count": 3,
+      "layout_inherited": true
+    },
+    {
+      "page": 6,
+      "layout_name": "Title and Content",
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout2.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    },
+    {
+      "page": 7,
+      "layout_name": "Title and Content",
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "master_name": "",
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "slide_layout_rels": [
+        "/ppt/slideLayouts/slideLayout2.xml"
+      ],
+      "placeholder_idx_in_slide_xml": [
+        null,
+        "1"
+      ],
+      "placeholder_count": 2,
+      "layout_inherited": true
+    }
+  ],
+  "decisions": [
+    {
+      "page": 1,
+      "page_type": "cover",
+      "layout_index": 0,
+      "layout_name": "Title Slide",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.9833,
+          "fits": true,
+          "line_counts": [
+            2
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.9833,
+              "fits": true,
+              "line_counts": [
+                2
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 8.5,
+            "h": 1.6076
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 0.7867,
+          "fits": true,
+          "line_counts": [
+            2
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 0.7867,
+              "fits": true,
+              "line_counts": [
+                2
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 4.9056000000000015,
+            "h": 5.07
+          }
+        }
+      ],
+      "images": []
+    },
+    {
+      "page": 2,
+      "page_type": "outline",
+      "layout_index": 1,
+      "layout_name": "Title and Content",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 1.25
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 4.4891,
+          "fits": true,
+          "line_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 4.4891,
+              "fits": true,
+              "line_counts": [
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 4.9497
+          }
+        }
+      ],
+      "images": []
+    },
+    {
+      "page": 3,
+      "page_type": "question",
+      "layout_index": 1,
+      "layout_name": "Title and Content",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 1.25
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 0.9255,
+          "fits": true,
+          "line_counts": [
+            1,
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 0.9255,
+              "fits": true,
+              "line_counts": [
+                1,
+                1
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 4.9497
+          }
+        }
+      ],
+      "images": []
+    },
+    {
+      "page": 4,
+      "page_type": "methods",
+      "layout_index": 1,
+      "layout_name": "Title and Content",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 1.25
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 2.3833,
+          "fits": true,
+          "line_counts": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 2.3833,
+              "fits": true,
+              "line_counts": [
+                1,
+                1,
+                2,
+                1
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 4.9497
+          }
+        }
+      ],
+      "images": []
+    },
+    {
+      "page": 5,
+      "page_type": "results",
+      "layout_index": 8,
+      "layout_name": "Picture with Caption",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 6.0,
+            "h": 0.6198
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 20,
+          "total_height_in": 0.6556,
+          "fits": true,
+          "line_counts": [
+            2
+          ],
+          "attempts": [
+            {
+              "size_pt": 20,
+              "height_in": 0.6556,
+              "fits": true,
+              "line_counts": [
+                2
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 6.0,
+            "h": 0.8802
+          }
+        }
+      ],
+      "images": [
+        {
+          "id": "图1",
+          "mode": "picture_placeholder",
+          "idx": 1
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "page_type": "limitations",
+      "layout_index": 1,
+      "layout_name": "Title and Content",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 1.25
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 1.3189,
+          "fits": true,
+          "line_counts": [
+            2,
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 1.3189,
+              "fits": true,
+              "line_counts": [
+                2,
+                1
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 4.9497
+          }
+        }
+      ],
+      "images": []
+    },
+    {
+      "page": 7,
+      "page_type": "conclusion",
+      "layout_index": 1,
+      "layout_name": "Title and Content",
+      "text_fits": [
+        {
+          "role": "title",
+          "chosen_size_pt": 30,
+          "total_height_in": 0.4917,
+          "fits": true,
+          "line_counts": [
+            1
+          ],
+          "attempts": [
+            {
+              "size_pt": 30,
+              "height_in": 0.4917,
+              "fits": true,
+              "line_counts": [
+                1
+              ]
+            }
+          ],
+          "min_pt": 22.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 1.25
+          }
+        },
+        {
+          "role": "body",
+          "chosen_size_pt": 24,
+          "total_height_in": 3.0312,
+          "fits": true,
+          "line_counts": [
+            3,
+            2,
+            2
+          ],
+          "attempts": [
+            {
+              "size_pt": 24,
+              "height_in": 3.0312,
+              "fits": true,
+              "line_counts": [
+                3,
+                2,
+                2
+              ]
+            }
+          ],
+          "min_pt": 16.0,
+          "box_in": {
+            "w": 9.0,
+            "h": 4.9497
+          }
+        }
+      ],
+      "images": []
+    }
+  ],
+  "fallbacks": [
+    {
+      "page": 1,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 cover 模具页，回退到版式新建"
+    },
+    {
+      "page": 1,
+      "type": "body_placeholder_missing",
+      "detail": "使用规则定位文本框替代正文占位符"
+    },
+    {
+      "page": 2,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 2,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 2,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    },
+    {
+      "page": 3,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 3,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 3,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    },
+    {
+      "page": 4,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 4,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 4,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    },
+    {
+      "page": 5,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 5,
+      "type": "body_items_condensed",
+      "detail": "正文超出容器，1 条要点压缩到首个分句（完整表述仍在该页备注里）"
+    },
+    {
+      "page": 5,
+      "type": "body_items_dropped",
+      "detail": "正文在最小字号 16.0pt 下仍超出容器，删减 2 条次要条目以保可读：• 消融实验显示，位置嵌入贡献了 / • 单元格级 F1 达到 0.8"
+    },
+    {
+      "page": 5,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 5,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    },
+    {
+      "page": 6,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 6,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 6,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    },
+    {
+      "page": 7,
+      "type": "stencil_unavailable",
+      "detail": "模板中没有可识别的 content 模具页，回退到版式新建"
+    },
+    {
+      "page": 7,
+      "type": "footer_placeholder_missing",
+      "detail": "按规则位置添加页脚文本框"
+    },
+    {
+      "page": 7,
+      "type": "page_number_placeholder_missing",
+      "detail": "按规则位置添加页码文本框"
+    }
+  ],
+  "slide_size_in": {
+    "width": 10.0,
+    "height": 7.5
+  },
+  "template_slides_removed": 0,
+  "theme_font_policy": "未显式指定的字体/颜色保持模板主题继承；仅字号按 layout_rules 设置。",
+  "stencil_pages": [],
+  "notes": [
+    "template_slides_removed 记录生成后移除的模板自带页数；移除发生在全部内容页生成之后。",
+    "stencil 字段存在表示该页由模板自带页克隆而来（套版），template_visual_preserved 表示图片/装饰形状已被真实复制。",
+    "inheritance.layout_inherited=true 表示该页存在 slideLayout 关系，且占位符或模板图形至少有一项成立。",
+    "text_fits.attempts 记录字号阶梯逐档测量结果，可复算；套版页的字号上限取模板原字号。"
+  ]
+}

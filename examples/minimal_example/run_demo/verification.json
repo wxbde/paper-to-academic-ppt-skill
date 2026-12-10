@@ -1,0 +1,10 @@
+{
+  "overall": "pass",
+  "evidence_map": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\evidence_map.json",
+  "deviation_report": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\c7b80f0d\\run_demo-refresh\\deviation_report.md",
+  "failed_check_count": 0,
+  "fallback_count": 22,
+  "untraceable_number_pages": [],
+  "missing_locators": [],
+  "export_status": "ok"
+}
