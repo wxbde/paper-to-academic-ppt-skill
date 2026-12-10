@@ -69,7 +69,7 @@ python scripts/run_pipeline.py \
 
 ## 四、GitHub 链接说明
 
-作品公开仓库：**https://github.com/wxbde/academic-ppt-skill**。`GITHUB_URL.txt` 第一行已填写该链接，第二行指向 `SKILL.md`。已用未登录方式（`curl` 不带令牌）验证仓库主页与 `raw` 文件均返回 200，评审无需登录即可打开。
+作品公开仓库：**https://github.com/wxbde/paper-to-academic-ppt-skill**。`GITHUB_URL.txt` 第一行已填写该链接，第二行指向 `SKILL.md`。已用未登录方式验证仓库主页与 `raw` 文件均返回 200，评审无需登录即可打开。
 
 ## 五、提交包与运行时产物边界
 
