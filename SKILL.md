@@ -169,6 +169,8 @@ python scripts/verify.py --deck-plan <dir>/deck_plan.json --pptx <dir>/deck.pptx
 6. **批量一致性与讲解分离**：页脚、页码、标题位置、留白与字号层级由规则统一施加到**整册每一页**；`consistency_check.py` 逐页检查页码文本、形状越界、字号下限、`claim_single_sentence`、`claims_not_duplicated`、`notes_separated_from_page`、`notes_no_verbatim_page_text`。只写「备注非空」不算合格——把页面 claim 原样塞进备注直接判失败。
 7. **字体颜色**：默认继承模板主题字体与主题色，仅在规则显式要求时设置字号与东亚字体；`config/font_pairs.json` 提供中英搭配与测量字体回退，字体文件缺失时记录为测量降级，不得据此改动正文。
 8. **导出渲染**：优先 LibreOffice，回退 PowerPoint COM；记录导出器、命令、PDF 页数、PNG 数与告警。PDF 页数必须等于 PPTX 页数；不一致时状态置为 `page_count_mismatch` 并进入偏差报告。字体替换报告取不到时明确写「导出器未报告」，不得声称一致。
+9. **使用增益客观对照**（`baseline_compare.py`）：同一论文材料上生成 naive 按段落翻页基线 vs Skill 主线重组产物，从实际文件算 9 维差异（页型覆盖/单句主张/跨页去重/证据定位/备注分离/图号对齐/模板继承/文本合规/字号阶梯），产出 `compare_report.json`（含诚实边界，不伪造平台分数）。
+10. **运行稳定性自测**（`stability_test.py`）：2 样本×2 次运行，验证完成态 + 自检 pass + 页数一致 + 页规划指纹一致。
 
 ## 异常处理
 
@@ -204,4 +206,7 @@ python scripts/verify.py --deck-plan <dir>/deck_plan.json --pptx <dir>/deck.pptx
 - `references/methods.md`：方法细节、检查项定义与判定阈值；
 - `references/template_preparation.md`：模板准备规范与版式命名约定；
 - `examples/minimal_example/`：最小可运行示例（示例输出，非正式案例答案）；
+- `examples/case_bank/README.md`：可复用题集与判分映射；
+- `SCORE_ALIGNMENT.md`：评分点逐分对齐表（得分点→脚本→自检→产物证明）；
+- `docs/innovation_evidence.md`：创新点相对已有方案的边界与反证；
 - `docs/usage.md`：完整调用说明、限制与故障处理。
