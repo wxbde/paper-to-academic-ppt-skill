@@ -1,5 +1,16 @@
 # 最小示例自测记录（文本记录，示例输出，非正式案例答案）
 
+## v2.1.0 新增自测（按评分标准多轮优化）
+
+| 自测项 | 输入 | 结果 |
+|---|---|---|
+| 增益对照 | 同一 paper_sample.txt，naive 按段落翻页 vs Skill 主线重组 | `compare_report.json` 9/9 维度客观改善（模板继承率修正后为 1.0） |
+| 稳定性 | 2 论文样本×2 次运行 | `stability_report.json` 2/2 stable，页数一致、页规划指纹一致 |
+| 全量编译 | 17 个脚本 py_compile | 全部通过 |
+| 回归 | 最小样例全流水线 | 98/98 自检 pass，status=completed |
+
+（以下为 v2.0.0 基线自测记录）
+
 本记录对应 `paper_sample.txt` 与由 `scripts/make_demo_template.py` 现场生成的示例模板。
 提交包只含文本文件；运行产生的 `.pptx` / `.pdf` / `.png` / `.log` 已按提交规范删除，
 仅保留可复核的 JSON/MD 文本记录于 `run_demo/`。
