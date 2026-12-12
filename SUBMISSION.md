@@ -75,7 +75,15 @@ python scripts/run_pipeline.py \
 
 提交包只含文本文件（当前 37 个，远低于 50 文件 / 2MB 限制），不含任何 `.pptx`/`.pdf`/`.png`/`.log` 二进制或运行产物。可编辑演示文件、PDF/PNG 预览与逐页证据是**运行时产物**，按 Harbor 约定写入 `/app/output/`，不随 Skill 包提交，也不作为预制答案。
 
-## 六、可靠体验与异常处理的具体设计
+## 六、逐分对齐、增益证据与创新边界（v2.1.0 新增）
+
+- `SCORE_ALIGNMENT.md`：按 task.md 评分维度逐分列出"得分点→负责脚本→自检项→产物证明"，如实写边界。
+- `compare_report.json`：`baseline_compare.py` 在同一论文材料上对照 naive 按段落翻页 vs Skill 主线重组，从实际文件算 9 维差异（本地实测 9/9 改善），作为使用增益的可核验证据；不伪造平台对照分数。
+- `stability_report.json`：`stability_test.py` 2 样本×2 次验证确定性（本地实测 2/2 stable）。
+- `docs/innovation_evidence.md`：逐项写清相对通用 PPT 工具/手工排版的边界与反证。
+- `examples/case_bank/README.md`：6 类可复用题集与判分映射。
+
+## 七、可靠体验与异常处理的具体设计
 
 - **触发**：`SKILL.md` 的 `name`/`description` 明确「论文转 PPT / 模板套用 / 图表适配 / 导出渲染」触发场景；评测入口 `harbor_run.py` 优先一次跑完全流程。
 - **运行稳定**：论文路径、模板路径、图目录支持绝对路径与相对路径多种基准；探测不到时触发输入目录递归扫描；`case_probe.json` 记录所有候选供人工/ Agent 修正。`output_contract` 字段即使名称未知，也按语义与扩展名推断填入真实产物路径，避免契约字段留空。
