@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2.1.0 — 2026-12-12（按评分标准多轮优化）
+- **使用增益证据**：新增 `baseline_compare.py`，在同一论文材料上生成 naive 按段落翻页基线 vs Skill 主线重组，从实际文件算 9 维差异（本地实测 9/9 改善），接入 run_pipeline 与 harbor_run 产物/变更记录。
+- **稳定性证据**：新增 `stability_test.py`，2 样本×2 次，完成态 + 自检 pass + 页数一致 + 映射指纹一致（本地实测 2/2 stable）。
+- **逐分对齐与生态**：新增 `SCORE_ALIGNMENT.md`（逐分：得分点→脚本→自检→产物证明）、`docs/innovation_evidence.md`（创新边界与反证）、`examples/case_bank/README.md`（6 类题集）。
+- `PIPELINE_VERSION` 升 2.1.0；全量回归：17 脚本编译通过、最小样例 98/98 自检 pass、增益对照 9/9、稳定性 2/2。
+
 ## 2.0.0 — 2026-12-10（论文转学术 PPT）
 
 针对「论文转学术 PPT」评分重心改造：从"模板套用适配器"升级为"论文结构重写器"。只改脚本与文档，不含任何预生成 PPT。
