@@ -52,6 +52,7 @@ python scripts/run_pipeline.py \
 | `evidence_map.json` | 逐页证据映射与不可追溯数值 |
 | `deviation_report.md` | 人可读偏差/回退/不确定性汇总 |
 | `version_log.json` / `run.log` | 哈希、命令、耗时、状态与失败阶段 |
+| `compare_report.json` | 使用增益客观对照（naive 按段落翻页 vs Skill 主线重组，9 维） |
 
 ## 4. 关键方法
 
