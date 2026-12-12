@@ -211,7 +211,7 @@ def _copy_evidence(run_dir: Path, out_dir: Path) -> List[str]:
         "evidence_map.json", "inheritance_report.json", "chart_manifest.json",
         "self_check.json", "deviation_report.md", "version_log.json", "run.log",
         "verification.json", "export_report.json", "template_profile.json",
-        "paper_profile.json", "deck_plan.json",
+        "paper_profile.json", "deck_plan.json", "compare_report.json",
     )
     copied = []
     for name in names:
@@ -426,6 +426,8 @@ def run(args: argparse.Namespace) -> Dict[str, Any]:
     if deviation.exists():
         result["change_records"].append("deviation_report.md（逐页回退、溢出、导出告警）")
     result["change_records"].append("version_log.json（脚本/配置哈希、步骤耗时与状态）")
+    if (out_dir / "compare_report.json").exists():
+        result["change_records"].append("compare_report.json（使用增益客观对照：naive 基线 vs Skill 产物）")
     if export_report.get("warnings"):
         result["uncertainty"].append("导出告警：%d 条，详见 export_report.json" % len(export_report["warnings"]))
     if verification.get("untraceable_number_pages"):
