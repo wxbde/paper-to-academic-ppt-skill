@@ -30,7 +30,7 @@ from common import RunLogger, read_json, sha256_file, utc_now, write_json  # noq
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = Path(__file__).resolve().parent
-PIPELINE_VERSION = "2.0.0"
+PIPELINE_VERSION = "2.1.0"
 
 
 def _run_step(logger: RunLogger, name: str, script: str, extra: List[str], version_log: Dict[str, Any]) -> int:
@@ -218,6 +218,18 @@ def run(args: argparse.Namespace) -> Dict[str, Any]:
         if rc != 0:
             logger.warn("verify 返回非零，请检查偏差报告")
 
+        # 使用增益客观对照：同一论文材料上 naive 按段落翻页 vs Skill 主线重组（可核验证据）
+        if not args.skip_compare:
+            rc = _run_step(
+                logger, "baseline_compare", "baseline_compare.py",
+                ["--deck-plan", deck_plan, "--evidence", str(out_dir / "evidence_map.json"),
+                 "--self-check", self_check, "--inheritance", inheritance,
+                 "--out", str(out_dir / "compare_report.json")],
+                version_log,
+            )
+            if rc != 0:
+                logger.warn("baseline_compare 失败，不影响主产物")
+
         verification = read_json(out_dir / "verification.json", {})
         paper_profile = read_json(out_dir / "paper_profile.json", {})
         # 扫描版 PDF 文本层几乎为空：必须在记录里说清不可靠，但仍要把可编辑产物、
@@ -255,6 +267,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     ap.add_argument("--font-config", default="config/font_pairs.json")
     ap.add_argument("--max-figures", type=int, default=3)
     ap.add_argument("--skip-export", action="store_true")
+    ap.add_argument("--skip-compare", action="store_true", help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
 
     result = run(args)
